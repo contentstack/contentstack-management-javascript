@@ -1,5 +1,10 @@
 # Changelog
 
+## [v1.32.1](https://github.com/contentstack/contentstack-management-javascript/tree/v1.32.1) (2026-12-29)
+
+- Resolved security vulnerabilities in dependencies
+  - `axios` minimum raised to `^1.21.0` (SNYK-JS-AXIOS-24337965, SNYK-JS-AXIOS-24337958, SNYK-JS-AXIOS-23188833)
+
 ## [v1.32.0](https://github.com/contentstack/contentstack-management-javascript/tree/v1.32.0) (2026-11-12)
 
 - Enh

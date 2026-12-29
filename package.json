@@ -1,6 +1,6 @@
 {
   "name": "@contentstack/management",
-  "version": "1.32.0",
+  "version": "1.32.1",
   "description": "The Content Management API is used to manage the content of your Contentstack account",
   "main": "./dist/node/contentstack-management.js",
   "browser": "./dist/web/contentstack-management.js",
@@ -55,7 +55,7 @@
   "dependencies": {
     "@contentstack/utils": "^1.9.1",
     "assert": "^2.1.0",
-    "axios": "^1.20.0",
+    "axios": "^1.21.0",
     "buffer": "^6.0.3",
     "form-data": "^4.0.6",
     "husky": "^9.1.7",
